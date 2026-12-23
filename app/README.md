@@ -18,7 +18,7 @@ npm run preview
 PWA installation requires HTTPS or localhost. Each device has its own IndexedDB database; use JSON export/import to move data between devices.
 
 ## GitHub Pages deployment
-The `main` branch deploys automatically to [GitHub Pages](https://devavijayakumar.github.io/Strategy/) after changes to `app/`. The deployment workflow builds the app with its project-page asset path.
+Enable GitHub Pages for this repository in Settings > Pages and select GitHub Actions as the source. After that, changes to `app/` on `main` deploy automatically to [GitHub Pages](https://devavijayakumar.github.io/Strategy/). The workflow builds the app with its project-page asset path.
 
 ## CSV format
 Required columns (case-insensitive): `datetime,open,high,low,close,volume`. `timestamp`, `time`, `date`, `o`, `h`, `l`, `c`, `vol` are also accepted. Timestamps may be ISO date/time or Unix seconds/milliseconds.
